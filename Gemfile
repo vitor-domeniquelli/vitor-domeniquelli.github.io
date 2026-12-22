@@ -13,3 +13,6 @@ end
 
 gem 'kramdown', '>= 2.5'
 gem 'kramdown-parser-gfm'
+
+# Fusos horários: só o Windows precisa, para rodar o site localmente
+gem 'tzinfo-data' if Gem.win_platform?

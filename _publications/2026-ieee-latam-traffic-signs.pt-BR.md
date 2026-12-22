@@ -5,6 +5,7 @@ collection: publications
 category: manuscripts
 permalink: /publications/2026-traffic-signs-yolo/
 date: 2026-12-19
+authors: "V. D. Chagas, M. C. Silva"
 venue: "IEEE Latin America Transactions"
 status: "Em revisão na"
 excerpt: "Detecção de placas de trânsito brasileiras com YOLO em um robô de baixo custo com ESP32-CAM, testada em vários ambientes, com latência medida em 60 corridas."

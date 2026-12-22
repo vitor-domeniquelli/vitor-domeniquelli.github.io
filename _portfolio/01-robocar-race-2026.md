@@ -26,9 +26,9 @@ points:
 
 <!-- PENDENTE: vídeo do projeto funcionando (link do YouTube) -->
 
-A scale robot car that drives on its own through a mini city, following traffic signs and traffic lights. We built it for the RoboCar Race, an autonomous car competition, and won 1st place in the Master category at Fatec Santo Amaro in December 2026.
+A scale robot car that drives on its own through a mini city, following traffic signs and traffic lights. Two of us built it for the RoboCar Race, an autonomous car competition, and won 1st place in the Master category at Fatec Santo Amaro in December 2026.
 
-**What I did:** the car's computer vision, with two YOLO detection models, one for traffic lights and one for traffic signs.
+**What I did:** the car's computer vision, with two YOLO detection models, one for traffic lights and one for traffic signs. I also worked on keeping the car centered in its lane, the hardest problem of the project.
 
 **Hardware:** Raspberry Pi 5 with a Hailo-8L accelerator and an Intel RealSense D435i camera.
 

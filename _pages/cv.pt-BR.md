@@ -44,7 +44,7 @@ Estudante intercambista, com orientação do Prof. Dr. Hiroyuki Manabe
 Ensino e extensão
 ======
 * **Instrutor de Robótica**, Outcome School (ONG dos EUA), mar/2026 – set/2026
-* **Instrutor de Robótica**, projeto de extensão da UFABC em escolas públicas, dez/2022 – atual
+* **Coordenador e Instrutor de Robótica**, projeto de extensão da UFABC em escolas públicas, dez/2022 – atual
 
 Prêmios
 ======

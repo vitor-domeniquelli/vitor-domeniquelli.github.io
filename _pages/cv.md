@@ -46,7 +46,7 @@ Exchange student, advised by Prof. Dr. Hiroyuki Manabe
 Teaching and outreach
 ======
 * **Robotics Instructor**, Outcome School (US nonprofit), Mar 2026 – Sep 2026
-* **Robotics Instructor**, UFABC outreach project in public schools, Dec 2022 – present
+* **Robotics Coordinator and Instructor**, UFABC outreach project in public schools, Dec 2022 – present
 
 Awards
 ======

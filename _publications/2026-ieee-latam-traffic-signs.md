@@ -5,6 +5,7 @@ collection: publications
 category: manuscripts
 permalink: /publications/2026-traffic-signs-yolo/
 date: 2026-12-19
+authors: "V. D. Chagas, M. C. Silva"
 venue: "IEEE Latin America Transactions"
 status: "Under review at"
 excerpt: "Detection of Brazilian traffic signs with YOLO on a low-cost ESP32-CAM robot, tested across environments, with latency measured in 60 robot runs."

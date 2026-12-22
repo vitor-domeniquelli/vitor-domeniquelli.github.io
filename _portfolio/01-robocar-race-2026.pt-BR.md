@@ -26,9 +26,9 @@ points:
 
 <!-- PENDENTE: vídeo do projeto funcionando (link do YouTube) -->
 
-Um carro robô em escala que anda sozinho por uma minicidade, seguindo placas de trânsito e semáforos. Fizemos o carro para a RoboCar Race, uma competição de carros autônomos, e ficamos em 1º lugar na categoria Master, na Fatec Santo Amaro, em dezembro de 2026.
+Um carro robô em escala que anda sozinho por uma minicidade, seguindo placas de trânsito e semáforos. Fizemos o carro em dupla para a RoboCar Race, uma competição de carros autônomos, e ficamos em 1º lugar na categoria Master, na Fatec Santo Amaro, em dezembro de 2026.
 
-**O que eu fiz:** a visão computacional do carro, com dois modelos de detecção YOLO, um para semáforos e outro para placas.
+**O que eu fiz:** a visão computacional do carro, com dois modelos de detecção YOLO, um para semáforos e outro para placas. Também trabalhei em manter o carro no centro da faixa, o problema mais difícil do projeto.
 
 **Hardware:** Raspberry Pi 5 com acelerador Hailo-8L e câmera Intel RealSense D435i.
 
