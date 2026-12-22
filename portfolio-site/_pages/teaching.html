@@ -1,0 +1,25 @@
+---
+layout: archive
+title: "Teaching"
+lang: en
+permalink: /teaching/
+author_profile: true
+---
+
+{% include base_path %}
+
+I teach robotics and electronics through hands-on projects, in person and online.
+
+{% comment %} Cada seção lista os itens de _teaching com a mesma category. Para conteúdo online (YouTube, cursos), crie itens com category: online. {% endcomment %}
+{% assign sections = "courses:Courses and outreach|online:Online content" | split: "|" %}
+{% for s in sections %}
+  {% assign key = s | split: ":" | first %}
+  {% assign label = s | split: ":" | last %}
+  {% assign items = site.teaching | where: "category", key | sort: "date" | reverse %}
+  {% if items.size > 0 %}
+  <h2>{{ label }}</h2>
+  {% for post in items %}
+    {% include archive-single.html %}
+  {% endfor %}
+  {% endif %}
+{% endfor %}

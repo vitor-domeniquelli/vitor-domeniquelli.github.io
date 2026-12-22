@@ -1,0 +1,57 @@
+# Textos da página inicial, por idioma.
+en:
+  featured: "Featured projects"
+  see_project: "See the project"
+  all_projects: "All projects"
+  example_badge: "Example"
+  example_note: "Example video or image, to be replaced by the real one."
+  skills_title: "Technical skills"
+  skills:
+    - icon: "fa-robot"
+      name: "Robotics and embedded systems"
+      items: ["ROS 2", "Arduino", "ESP32", "Raspberry Pi", "Sensors and actuators"]
+    - icon: "fa-microchip"
+      name: "Electronics and prototyping"
+      items: ["Circuit assembly", "Oscilloscope", "Signal generator", "3D modeling and printing"]
+    - icon: "fa-eye"
+      name: "Programming and computer vision"
+      items: ["Python", "C", "OpenCV", "YOLO"]
+    - icon: "fa-database"
+      name: "Tools and data"
+      items: ["Git/GitHub", "Linux (Ubuntu)", "Windows", "SQL", "AWS"]
+  volunteer_title: "Volunteering"
+  volunteer:
+    - name: "Robotics for public school students"
+      org: "RobotIEEE / TamanduAula, IEEE RAS UFABC"
+      period: "Dec 2022 – present"
+      text: "I coordinate a UFABC outreach project that brings robotics to public schools, with a team of volunteer instructors. More than 30 high school students trained, with preparation for the Brazilian Robotics Olympiad (OBR). 1st place, Best Educational Project, IEEE Brazil Council SAC Awards 2024."
+      photos: ["volunteer-exemplo-1.jpg", "volunteer-exemplo-2.jpg", "volunteer-exemplo-3.jpg"]
+      placeholder: true
+pt-BR:
+  featured: "Projetos em destaque"
+  see_project: "Ver o projeto"
+  all_projects: "Todos os projetos"
+  example_badge: "Exemplo"
+  example_note: "Vídeo ou imagem de exemplo, a ser trocado pelo real."
+  skills_title: "Habilidades técnicas"
+  skills:
+    - icon: "fa-robot"
+      name: "Robótica e embarcados"
+      items: ["ROS 2", "Arduino", "ESP32", "Raspberry Pi", "Sensores e atuadores"]
+    - icon: "fa-microchip"
+      name: "Eletrônica e prototipagem"
+      items: ["Montagem de circuitos", "Osciloscópio", "Gerador de sinais", "Modelagem e impressão 3D"]
+    - icon: "fa-eye"
+      name: "Programação e visão computacional"
+      items: ["Python", "C", "OpenCV", "YOLO"]
+    - icon: "fa-database"
+      name: "Ferramentas e dados"
+      items: ["Git/GitHub", "Linux (Ubuntu)", "Windows", "SQL", "AWS"]
+  volunteer_title: "Voluntariado"
+  volunteer:
+    - name: "Robótica para alunos de escolas públicas"
+      org: "RobotIEEE / TamanduAula, IEEE RAS UFABC"
+      period: "dez/2022 – atual"
+      text: "Coordeno um projeto de extensão da UFABC que leva robótica a escolas públicas, com uma equipe de instrutores voluntários. Mais de 30 alunos do ensino médio formados, com preparação para a Olimpíada Brasileira de Robótica (OBR). 1º lugar como Melhor Projeto Educacional no IEEE Brazil Council SAC Awards 2024."
+      photos: ["volunteer-exemplo-1.jpg", "volunteer-exemplo-2.jpg", "volunteer-exemplo-3.jpg"]
+      placeholder: true

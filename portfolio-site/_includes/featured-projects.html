@@ -1,0 +1,33 @@
+{% include base_path %}
+{% assign t = site.data.home[site.active_lang] | default: site.data.home.en %}
+{% assign items = site.portfolio | where: "featured", true | sort: "order" %}
+<section class="featured">
+  <h2 class="featured__title">{{ t.featured }}</h2>
+  {% for p in items %}
+  {% assign vid = nil %}{% assign vid_ex = false %}
+  {% if p.video_file %}{% if p.video_example != true or site.show_examples %}{% assign vid = p.video_file %}{% assign vid_ex = p.video_example %}{% endif %}{% endif %}
+  {% assign img = p.header.teaser %}
+  {% if p.teaser_example and site.show_examples != true %}{% assign img = nil %}{% endif %}
+  <article class="feature{% unless vid or img %} feature--nomedia{% endunless %}">
+    {% if vid or img %}
+    <a class="feature__media" href="{{ base_path }}{{ p.url }}">
+      {% if vid %}
+        <video autoplay muted loop playsinline><source src="{{ vid | relative_url }}" type="video/mp4"></video>
+        {% if vid_ex %}<span class="feature__badge">{{ t.example_badge }}</span>{% endif %}
+      {% else %}
+        <img src="{{ img | prepend: '/images/' | relative_url }}" alt="">
+        {% if p.teaser_example %}<span class="feature__badge">{{ t.example_badge }}</span>{% endif %}
+      {% endif %}
+    </a>
+    {% endif %}
+    <div class="feature__body">
+      <p class="feature__kicker">{{ p.kicker }}</p>
+      <h3 class="feature__name"><a href="{{ base_path }}{{ p.url }}">{{ p.title }}</a></h3>
+      <ul class="feature__points">{% for b in p.points %}<li>{{ b }}</li>{% endfor %}</ul>
+      <ul class="feature__tags">{% for tag in p.tags_list %}<li>{{ tag }}</li>{% endfor %}</ul>
+      <a class="btn btn--primary" href="{{ base_path }}{{ p.url }}">{{ t.see_project }}</a>
+    </div>
+  </article>
+  {% endfor %}
+  <p class="featured__all"><a href="{{ base_path }}/portfolio/">{{ t.all_projects }} →</a></p>
+</section>

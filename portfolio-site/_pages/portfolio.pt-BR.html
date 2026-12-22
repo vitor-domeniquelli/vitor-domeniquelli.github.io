@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Projetos"
+lang: pt-BR
+permalink: /portfolio/
+author_profile: true
+---
+
+{% include base_path %}
+
+<div class="grid__wrapper">
+{% assign items = site.portfolio | sort: "order" %}
+{% for post in items %}
+  {% include archive-single.html type="grid" %}
+{% endfor %}
+</div>

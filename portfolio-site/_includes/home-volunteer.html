@@ -1,0 +1,19 @@
+{% assign t = site.data.home[site.active_lang] | default: site.data.home.en %}
+<section class="home-section">
+  <h2 class="home-section__title">{{ t.volunteer_title }}</h2>
+  {% for v in t.volunteer %}
+  <article class="volunteer">
+    <h3 class="volunteer__name">{{ v.name }}</h3>
+    <p class="volunteer__meta">{{ v.org }} · {{ v.period }}</p>
+    <p>{{ v.text }}</p>
+    {% assign show_photos = true %}{% if v.placeholder and site.show_examples != true %}{% assign show_photos = false %}{% endif %}
+    {% if v.photos and show_photos %}
+    <div class="gallery">
+      {% for ph in v.photos %}
+      <figure class="gallery__item"><img src="{{ ph | prepend: '/images/' | relative_url }}" alt="" loading="lazy">{% if v.placeholder %}<span class="feature__badge">{{ t.example_badge }}</span>{% endif %}</figure>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>

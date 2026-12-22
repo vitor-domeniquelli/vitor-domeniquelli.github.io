@@ -1,0 +1,30 @@
+# Menu do site, um bloco por idioma (o primeiro é o padrão de reserva).
+main:
+  - title: "Projects"
+    url: /portfolio/
+  - title: "Publications"
+    url: /publications/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "CV"
+    url: /cv/
+
+en:
+  - title: "Projects"
+    url: /portfolio/
+  - title: "Publications"
+    url: /publications/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "CV"
+    url: /cv/
+
+pt-BR:
+  - title: "Projetos"
+    url: /portfolio/
+  - title: "Publicações"
+    url: /publications/
+  - title: "Ensino"
+    url: /teaching/
+  - title: "Currículo"
+    url: /cv/
